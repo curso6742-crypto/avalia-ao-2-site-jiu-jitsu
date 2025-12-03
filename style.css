@@ -1,0 +1,205 @@
+/* Configurações Globais */
+:root {
+    --cor-principal: #004a77; /* Azul Escuro */
+    --cor-secundaria: #f2f2f2; /* Cinza Claro */
+    --cor-destaque: #e8a200; /* Amarelo/Dourado */
+    --cor-texto: #333;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    line-height: 1.6;
+}
+
+/* Cabeçalho e Navegação */
+.cabecalho {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-toggle {
+    display: none; /* Oculto em telas grandes */
+}
+
+/* Seções de Conteúdo */
+.conteudo-section {
+    padding: 60px 10%;
+    margin-bottom: 20px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Seção Hero */
+.hero {
+    background-color: #002e4d; 
+    color: white;
+    text-align: center;
+    padding: 100px 10%;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+/* Botão CTA */
+.cta-button {
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ffc107;
+}
+
+/* Fundamentos Cards */
+.cards-fundamentos {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Destaque (Armlock Voador) */
+.destaque {
+    background-color: #f7f7f7;
+    border-left: 5px solid var(--cor-destaque);
+}
+
+.video-tutorial {
+    margin: 30px 0;
+    text-align: center;
+}
+
+.video-tutorial img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Abas de Técnicas */
+.abas-tecnicas {
+    margin-top: 20px;
+}
+
+.aba-btn {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-principal);
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-right: 5px;
+    border-radius: 5px 5px 0 0;
+    transition: background-color 0.3s;
+}
+
+.aba-btn.active {
+    background-color: var(--cor-principal);
+    color: white;
+}
+
+.aba-conteudo {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 0 5px 5px 5px;
+    display: none;
+}
+
+.aba-conteudo.active {
+    display: block;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: var(--cor-principal);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.sociais span {
+    margin: 0 10px;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* Estilos para Mobile (Exemplo simples) */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav-links.open {
+        display: flex;
+        position: absolute;
+        top: 60px; /* Ajustar conforme a altura do header */
+        left: 0;
+        background-color: var(--cor-principal);
+        box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        color: white;
+        border: none;
+        font-size: 1.5em;
+    }
+    
+    .cards-fundamentos {
+        flex-direction: column;
+    }
+}
